@@ -2,10 +2,9 @@
   <img src="./banner.svg" width="100%" alt="Mehtab Gul" />
 </p>
 
-<table width="100%"><tr>
-  <td width="50%" valign="top"><img src="./about.svg" width="100%" alt="About" /></td>
-  <td width="50%" valign="top"><img src="./now.svg" width="100%" alt="Now" /></td>
-</tr></table>
+<p align="center">
+  <img src="./assets/about.svg" width="49.3%" alt="About" /><img src="./assets/gap.svg" width="1.4%" alt="" /><img src="./assets/now.svg" width="49.3%" alt="Now" />
+</p>
 
 <p align="center">
   <img src="./tracks.svg" width="100%" alt="three tracks, one spine" />
