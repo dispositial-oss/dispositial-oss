@@ -3,8 +3,8 @@
 </p>
 
 <table width="100%"><tr>
-  <td width="50%" valign="top"><img src="./about.svg" width="100%" alt="About" /></td>
-  <td width="50%" valign="top"><img src="./now.svg" width="100%" alt="Now" /></td>
+  <td width="50%" valign="top"><img src="./about.svg" width="120%" alt="About" /></td>
+  <td width="50%" valign="top"><img src="./now.svg" width="120%" alt="Now" /></td>
 </tr></table>
 
 <p align="center">
