@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.svg" width="49.3%" alt="About" /><img src="./assets/gap.svg" width="1.4%" alt="" /><img src="./assets/now.svg" width="49.3%" alt="Now" />
+  <img src="./assets/about.svg" width="49.3%" alt="About" /><img src="./gap.svg" width="1.4%" alt="" /><img src="./now.svg" width="49.3%" alt="Now" />
 </p>
 
 <p align="center">
